@@ -1,7 +1,7 @@
 {
   "source": "Department of Energy (DOE) — Oil Monitor",
   "sourceUrl": "https://doe.gov.ph/data-and-prices/liquid-fuels/oil-monitor",
-  "retrievedAt": "2026-11-13T07:55:47.259Z",
+  "retrievedAt": "2026-11-27T09:40:06.165Z",
   "status": "verified",
   "unit": "PHP per liter",
   "coverage": "Weekly pump price adjustments implemented by oil companies, as summarised by DOE. Ranges reflect differences between companies. Not a nationwide pump price.",
@@ -383,6 +383,27 @@
         "kerosene": 57.66
       },
       "sourceUrl": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/Oil%20Monitor%2010%20November.pdf"
+    },
+    {
+      "effectiveDate": "2026-11-17",
+      "gasoline": {
+        "min": -1.5,
+        "max": -1.5
+      },
+      "diesel": {
+        "min": -3.8,
+        "max": -3.8
+      },
+      "kerosene": {
+        "min": -5.8,
+        "max": -5.8
+      },
+      "ytdNet": {
+        "gasoline": 53.75,
+        "diesel": 56.73,
+        "kerosene": 51.86
+      },
+      "sourceUrl": "https://d24qbtp4vooyzi.cloudfront.net/api/media/file/Oil%20Monitor%2017%20November.pdf"
     }
   ],
   "notes": [
