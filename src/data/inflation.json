@@ -1,11 +1,11 @@
 {
   "source": "Philippine Statistics Authority (PSA) — OpenSTAT",
   "sourceUrl": "https://openstat.psa.gov.ph/",
-  "retrievedAt": "2026-11-05T13:10:02.687Z",
+  "retrievedAt": "2026-12-04T01:59:12.106Z",
   "status": "verified",
   "unit": "percent, year-on-year",
   "baseYear": 2018,
-  "latestPeriod": "2026-10",
+  "latestPeriod": "2026-11",
   "series": {
     "headline": [
       {
@@ -383,6 +383,10 @@
       {
         "period": "2026-10",
         "value": 7.8
+      },
+      {
+        "period": "2026-11",
+        "value": 7.4
       }
     ],
     "core": [
@@ -760,6 +764,10 @@
       },
       {
         "period": "2026-10",
+        "value": 5.4
+      },
+      {
+        "period": "2026-11",
         "value": 5.4
       }
     ],
@@ -1139,6 +1147,10 @@
       {
         "period": "2026-10",
         "value": 6.4
+      },
+      {
+        "period": "2026-11",
+        "value": 5.8
       }
     ],
     "transport": [
@@ -1517,6 +1529,10 @@
       {
         "period": "2026-10",
         "value": 20.1
+      },
+      {
+        "period": "2026-11",
+        "value": 16.1
       }
     ]
   },
@@ -1973,6 +1989,10 @@
     },
     {
       "period": "2026-10",
+      "value": 0.72
+    },
+    {
+      "period": "2026-11",
       "value": 0.72
     }
   ],
