@@ -1,6 +1,6 @@
 {
   "unit": "percent per annum, gross",
-  "retrievedAt": "2026-11-04T16:00:00.000Z",
+  "retrievedAt": "2026-12-17T07:17:19.325Z",
   "freshnessDays": 45,
   "products": [
     {
@@ -8,10 +8,15 @@
       "bank": "Maya Bank",
       "product": "Maya Savings",
       "kind": "savings",
-      "baseTiers": [{ "upTo": null, "rate": 3.0 }],
+      "baseTiers": [
+        {
+          "upTo": null,
+          "rate": 3
+        }
+      ],
       "promo": {
         "name": "Monthly interest boosts",
-        "rate": 15.0,
+        "rate": 15,
         "cap": 100000,
         "conditions": [
           "Boosts from 5% up to 15% p.a. are earned through qualifying transactions each month and expire at month end",
@@ -36,14 +41,23 @@
       "verifiedOn": "2026-11-04",
       "status": "verified-manual",
       "evidence": "base interest rate will be 3% p.a",
-      "lastCheck": null
+      "lastCheck": {
+        "at": "2026-12-17T07:17:13.743Z",
+        "result": "match",
+        "note": "Evidence text found on the official source."
+      }
     },
     {
       "id": "gotyme-goalsave",
       "bank": "GoTyme Bank",
       "product": "GoalSave",
       "kind": "goal-savings",
-      "baseTiers": [{ "upTo": null, "rate": 3.0 }],
+      "baseTiers": [
+        {
+          "upTo": null,
+          "rate": 3
+        }
+      ],
       "promo": null,
       "crediting": null,
       "dayCount": null,
@@ -51,20 +65,32 @@
       "conditionalBonus": null,
       "withholdingTaxPct": 20,
       "liquidity": "Withdraw anytime to your Deposit account",
-      "notes": ["Up to 5 GoalSaves, no missions, no minimum maintaining balance.", "Crediting frequency is not stated on the official page."],
+      "notes": [
+        "Up to 5 GoalSaves, no missions, no minimum maintaining balance.",
+        "Crediting frequency is not stated on the official page."
+      ],
       "sourceUrl": "https://www.gotyme.com.ph/save-and-invest",
       "effectiveDate": null,
       "verifiedOn": "2026-11-04",
       "status": "verified-manual",
       "evidence": "earn 3.0% p.a. interest",
-      "lastCheck": null
+      "lastCheck": {
+        "at": "2026-12-17T07:17:14.875Z",
+        "result": "match",
+        "note": "Evidence text found on the official source."
+      }
     },
     {
       "id": "tonik-solo-stash",
       "bank": "Tonik Digital Bank",
       "product": "Solo Stash",
       "kind": "goal-savings",
-      "baseTiers": [{ "upTo": null, "rate": 3.25 }],
+      "baseTiers": [
+        {
+          "upTo": null,
+          "rate": 3.25
+        }
+      ],
       "promo": null,
       "crediting": null,
       "dayCount": null,
@@ -72,20 +98,32 @@
       "conditionalBonus": null,
       "withholdingTaxPct": 20,
       "liquidity": "Withdraw anytime",
-      "notes": ["Rate applies to the end-of-day balance.", "Group Stash earns 3.75% p.a. with an owner and at least two participants."],
+      "notes": [
+        "Rate applies to the end-of-day balance.",
+        "Group Stash earns 3.75% p.a. with an owner and at least two participants."
+      ],
       "sourceUrl": "https://tonikbank.com/deposit-interest-rates",
       "effectiveDate": null,
       "verifiedOn": "2026-11-04",
-      "status": "verified-manual",
+      "status": "needs-review",
       "evidence": "3.25% p.a.",
-      "lastCheck": null
+      "lastCheck": {
+        "at": "2026-12-17T07:17:15.533Z",
+        "result": "mismatch",
+        "note": "\"3.25% p.a.\" no longer found; rate may have changed."
+      }
     },
     {
       "id": "tonik-account",
       "bank": "Tonik Digital Bank",
       "product": "Tonik Account",
       "kind": "savings",
-      "baseTiers": [{ "upTo": null, "rate": 0.1 }],
+      "baseTiers": [
+        {
+          "upTo": null,
+          "rate": 0.1
+        }
+      ],
       "promo": null,
       "crediting": null,
       "dayCount": null,
@@ -93,68 +131,104 @@
       "conditionalBonus": null,
       "withholdingTaxPct": 20,
       "liquidity": "Withdraw anytime",
-      "notes": ["Tonik's main account. Higher rates are in Stashes and Time Deposits."],
+      "notes": [
+        "Tonik's main account. Higher rates are in Stashes and Time Deposits."
+      ],
       "sourceUrl": "https://tonikbank.com/deposit-interest-rates",
       "effectiveDate": null,
       "verifiedOn": "2026-11-04",
-      "status": "verified-manual",
+      "status": "needs-review",
       "evidence": "0.1% p.a.",
-      "lastCheck": null
+      "lastCheck": {
+        "at": "2026-12-17T07:17:15.533Z",
+        "result": "mismatch",
+        "note": "\"0.1% p.a.\" no longer found; rate may have changed."
+      }
     },
     {
       "id": "tonik-td-6m",
       "bank": "Tonik Digital Bank",
       "product": "Time Deposit (6 months)",
       "kind": "time-deposit",
-      "baseTiers": [{ "upTo": null, "rate": 4.0 }],
+      "baseTiers": [
+        {
+          "upTo": null,
+          "rate": 4
+        }
+      ],
       "promo": null,
       "crediting": "at-maturity",
       "dayCount": null,
       "termMonths": 6,
       "conditionalBonus": {
-        "rate": 1.0,
+        "rate": 1,
         "condition": "Paid at maturity only if you keep at least ₱10,000 average daily balance in your Tonik Savings Account every month of the term"
       },
       "withholdingTaxPct": 20,
       "liquidity": "Locked for the term",
-      "notes": ["Rates effective August 24, 2026.", "This calculator assumes each matured placement is renewed at the same rate."],
+      "notes": [
+        "Rates effective August 24, 2026.",
+        "This calculator assumes each matured placement is renewed at the same rate."
+      ],
       "sourceUrl": "https://tonikbank.com/deposit-interest-rates",
       "effectiveDate": "2026-08-24",
       "verifiedOn": "2026-11-04",
-      "status": "verified-manual",
+      "status": "needs-review",
       "evidence": "4% + 1% p.a.",
-      "lastCheck": null
+      "lastCheck": {
+        "at": "2026-12-17T07:17:15.534Z",
+        "result": "mismatch",
+        "note": "\"4% + 1% p.a.\" no longer found; rate may have changed."
+      }
     },
     {
       "id": "tonik-td-12m",
       "bank": "Tonik Digital Bank",
       "product": "Time Deposit (12 months)",
       "kind": "time-deposit",
-      "baseTiers": [{ "upTo": null, "rate": 3.5 }],
+      "baseTiers": [
+        {
+          "upTo": null,
+          "rate": 3.5
+        }
+      ],
       "promo": null,
       "crediting": "at-maturity",
       "dayCount": null,
       "termMonths": 12,
       "conditionalBonus": {
-        "rate": 1.0,
+        "rate": 1,
         "condition": "Paid at maturity only if you keep at least ₱10,000 average daily balance in your Tonik Savings Account every month of the term"
       },
       "withholdingTaxPct": 20,
       "liquidity": "Locked for the term",
-      "notes": ["Same 3.50% base applies to 9, 12, 18 and 24-month terms.", "Rates effective August 24, 2026.", "This calculator assumes each matured placement is renewed at the same rate."],
+      "notes": [
+        "Same 3.50% base applies to 9, 12, 18 and 24-month terms.",
+        "Rates effective August 24, 2026.",
+        "This calculator assumes each matured placement is renewed at the same rate."
+      ],
       "sourceUrl": "https://tonikbank.com/deposit-interest-rates",
       "effectiveDate": "2026-08-24",
       "verifiedOn": "2026-11-04",
-      "status": "verified-manual",
+      "status": "needs-review",
       "evidence": "3.50% + 1% p.a.",
-      "lastCheck": null
+      "lastCheck": {
+        "at": "2026-12-17T07:17:15.534Z",
+        "result": "mismatch",
+        "note": "\"3.50% + 1% p.a.\" no longer found; rate may have changed."
+      }
     },
     {
       "id": "cimb-upsave",
       "bank": "CIMB Bank PH",
       "product": "UpSave",
       "kind": "savings",
-      "baseTiers": [{ "upTo": null, "rate": 2.3 }],
+      "baseTiers": [
+        {
+          "upTo": null,
+          "rate": 2.3
+        }
+      ],
       "promo": null,
       "crediting": "monthly",
       "dayCount": 360,
@@ -162,20 +236,32 @@
       "conditionalBonus": null,
       "withholdingTaxPct": 20,
       "liquidity": "Withdraw anytime",
-      "notes": ["Interest = average daily balance × days in month ÷ 360 × rate, credited monthly.", "Free life insurance with ₱5,000 ADB (not modelled)."],
+      "notes": [
+        "Interest = average daily balance × days in month ÷ 360 × rate, credited monthly.",
+        "Free life insurance with ₱5,000 ADB (not modelled)."
+      ],
       "sourceUrl": "https://www.cimbbank.com.ph/content/dam/cimbph/pds/2026-pds/UpSave%20Account%20Product%20Disclosure_20260601_2.3%20Base%20Rate.pdf",
       "effectiveDate": "2026-06-01",
       "verifiedOn": "2026-11-04",
       "status": "verified-manual",
       "evidence": "interest rate of 2.30% per annum",
-      "lastCheck": null
+      "lastCheck": {
+        "at": "2026-12-17T07:17:17.696Z",
+        "result": "match",
+        "note": "Evidence text found on the official source."
+      }
     },
     {
       "id": "cimb-gsave",
       "bank": "CIMB Bank PH",
       "product": "GSave (via GCash)",
       "kind": "savings",
-      "baseTiers": [{ "upTo": null, "rate": 2.3 }],
+      "baseTiers": [
+        {
+          "upTo": null,
+          "rate": 2.3
+        }
+      ],
       "promo": null,
       "crediting": "monthly",
       "dayCount": 360,
@@ -183,20 +269,39 @@
       "conditionalBonus": null,
       "withholdingTaxPct": 20,
       "liquidity": "Withdraw anytime to GCash",
-      "notes": ["Requires a fully verified GCash account.", "Interest = average daily balance × days in month ÷ 360 × rate, credited monthly."],
+      "notes": [
+        "Requires a fully verified GCash account.",
+        "Interest = average daily balance × days in month ÷ 360 × rate, credited monthly."
+      ],
       "sourceUrl": "https://www.cimbbank.com.ph/content/dam/cimbph/pds/2026-pds/GSave%20Account%20Product%20Disclosure_20260601_2.3Base%20Rate.pdf",
       "effectiveDate": "2026-06-01",
       "verifiedOn": "2026-11-04",
       "status": "verified-manual",
       "evidence": "2.30% p.a. on your balances",
-      "lastCheck": null
+      "lastCheck": {
+        "at": "2026-12-17T07:17:19.325Z",
+        "result": "match",
+        "note": "Evidence text found on the official source."
+      }
     }
   ],
   "excluded": [
-    { "bank": "MariBank (formerly SeaBank PH)", "reason": "The official site confirms daily crediting but its public pages did not state the current rate when checked." },
-    { "bank": "UNO Digital Bank", "reason": "The official site refused automated access, so current rates could not be confirmed." },
-    { "bank": "OwnBank", "reason": "The homepage says \"up to 3.8% p.a. on Savings\" and \"up to 5.2%\" without naming the product or its conditions." },
-    { "bank": "Maya Personal Goals", "reason": "Tiered rates (4%–8%) are a promotion ending December 31, 2026; the rate after that is not published." }
+    {
+      "bank": "MariBank (formerly SeaBank PH)",
+      "reason": "The official site confirms daily crediting but its public pages did not state the current rate when checked."
+    },
+    {
+      "bank": "UNO Digital Bank",
+      "reason": "The official site refused automated access, so current rates could not be confirmed."
+    },
+    {
+      "bank": "OwnBank",
+      "reason": "The homepage says \"up to 3.8% p.a. on Savings\" and \"up to 5.2%\" without naming the product or its conditions."
+    },
+    {
+      "bank": "Maya Personal Goals",
+      "reason": "Tiered rates (4%–8%) are a promotion ending December 31, 2026; the rate after that is not published."
+    }
   ],
   "tax": {
     "rule": "20% final withholding tax on peso deposit interest (RA 12214, Capital Markets Efficiency Promotion Act, effective July 1, 2025)",
