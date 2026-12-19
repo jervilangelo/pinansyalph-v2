@@ -1,6 +1,6 @@
 {
   "unit": "percent per annum, gross",
-  "retrievedAt": "2026-12-17T07:17:19.325Z",
+  "retrievedAt": "2026-12-19T06:11:06.343Z",
   "freshnessDays": 45,
   "products": [
     {
@@ -39,10 +39,10 @@
       "sourceUrl": "https://www.mayabank.ph/highinterestsavings/",
       "effectiveDate": "2026-04-01",
       "verifiedOn": "2026-11-04",
-      "status": "verified-manual",
+      "status": "stale",
       "evidence": "base interest rate will be 3% p.a",
       "lastCheck": {
-        "at": "2026-12-17T07:17:13.743Z",
+        "at": "2026-12-19T06:10:59.288Z",
         "result": "match",
         "note": "Evidence text found on the official source."
       }
@@ -72,12 +72,12 @@
       "sourceUrl": "https://www.gotyme.com.ph/save-and-invest",
       "effectiveDate": null,
       "verifiedOn": "2026-11-04",
-      "status": "verified-manual",
+      "status": "stale",
       "evidence": "earn 3.0% p.a. interest",
       "lastCheck": {
-        "at": "2026-12-17T07:17:14.875Z",
-        "result": "match",
-        "note": "Evidence text found on the official source."
+        "at": "2026-12-19T06:11:01.410Z",
+        "result": "unreachable",
+        "note": "HTTP 405 for https://www.gotyme.com.ph/save-and-invest"
       }
     },
     {
@@ -108,7 +108,7 @@
       "status": "needs-review",
       "evidence": "3.25% p.a.",
       "lastCheck": {
-        "at": "2026-12-17T07:17:15.533Z",
+        "at": "2026-12-19T06:11:02.092Z",
         "result": "mismatch",
         "note": "\"3.25% p.a.\" no longer found; rate may have changed."
       }
@@ -140,7 +140,7 @@
       "status": "needs-review",
       "evidence": "0.1% p.a.",
       "lastCheck": {
-        "at": "2026-12-17T07:17:15.533Z",
+        "at": "2026-12-19T06:11:02.092Z",
         "result": "mismatch",
         "note": "\"0.1% p.a.\" no longer found; rate may have changed."
       }
@@ -176,7 +176,7 @@
       "status": "needs-review",
       "evidence": "4% + 1% p.a.",
       "lastCheck": {
-        "at": "2026-12-17T07:17:15.534Z",
+        "at": "2026-12-19T06:11:02.092Z",
         "result": "mismatch",
         "note": "\"4% + 1% p.a.\" no longer found; rate may have changed."
       }
@@ -213,7 +213,7 @@
       "status": "needs-review",
       "evidence": "3.50% + 1% p.a.",
       "lastCheck": {
-        "at": "2026-12-17T07:17:15.534Z",
+        "at": "2026-12-19T06:11:02.092Z",
         "result": "mismatch",
         "note": "\"3.50% + 1% p.a.\" no longer found; rate may have changed."
       }
@@ -243,10 +243,10 @@
       "sourceUrl": "https://www.cimbbank.com.ph/content/dam/cimbph/pds/2026-pds/UpSave%20Account%20Product%20Disclosure_20260601_2.3%20Base%20Rate.pdf",
       "effectiveDate": "2026-06-01",
       "verifiedOn": "2026-11-04",
-      "status": "verified-manual",
+      "status": "stale",
       "evidence": "interest rate of 2.30% per annum",
       "lastCheck": {
-        "at": "2026-12-17T07:17:17.696Z",
+        "at": "2026-12-19T06:11:04.652Z",
         "result": "match",
         "note": "Evidence text found on the official source."
       }
@@ -276,10 +276,10 @@
       "sourceUrl": "https://www.cimbbank.com.ph/content/dam/cimbph/pds/2026-pds/GSave%20Account%20Product%20Disclosure_20260601_2.3Base%20Rate.pdf",
       "effectiveDate": "2026-06-01",
       "verifiedOn": "2026-11-04",
-      "status": "verified-manual",
+      "status": "stale",
       "evidence": "2.30% p.a. on your balances",
       "lastCheck": {
-        "at": "2026-12-17T07:17:19.325Z",
+        "at": "2026-12-19T06:11:06.342Z",
         "result": "match",
         "note": "Evidence text found on the official source."
       }
